@@ -17,3 +17,6 @@ The Dockerfile is the source code of the Image.Once the Dockerfile is created, y
 Once you have the image of the container, you push image to docker hub(registry). The registry is like a git repository -- you can push and pull images.This image to run containers. A running container is very similar, in many aspects, to a virtual machine (but without the hypervisor).
 
 Each instruction inside a docker file is a layer. Image is formed using set of layers .
+
+
+Docker make use of OS kernal of underlying OS and containerize the application. On Windows Docker actually run with Linux container which means docker runs on top of linux virtual server inside windows
